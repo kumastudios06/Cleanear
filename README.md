@@ -1,0 +1,2 @@
+# Cleanear
+privacy-policy
